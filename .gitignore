@@ -1,0 +1,12 @@
+# API anahtarlari - ASLA paylasilmamali
+.env
+.env.*
+
+# Kisisel veriler: ayarlar/ekran konumu ve pozisyon + islem gecmisi
+kripto_widget.json
+kripto_widget_data.json
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]

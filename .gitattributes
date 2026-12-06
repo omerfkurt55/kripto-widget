@@ -1,0 +1,2 @@
+# Windows batch dosyalari CRLF olmali (LF ile goto/etiketler bozulabiliyor)
+*.bat text eol=crlf
